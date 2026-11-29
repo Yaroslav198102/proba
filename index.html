@@ -1,1 +1,33 @@
 
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хрестики-нулики</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="game">
+        <h1>Хрестики-нулики</h1>
+
+        <p id="status" class="status" aria-live="polite">Хід хрестика</p>
+
+        <div class="board" role="grid" aria-label="Ігрове поле">
+            <button class="cell" type="button" data-index="0" role="gridcell" aria-label="Клітинка 1"></button>
+            <button class="cell" type="button" data-index="1" role="gridcell" aria-label="Клітинка 2"></button>
+            <button class="cell" type="button" data-index="2" role="gridcell" aria-label="Клітинка 3"></button>
+            <button class="cell" type="button" data-index="3" role="gridcell" aria-label="Клітинка 4"></button>
+            <button class="cell" type="button" data-index="4" role="gridcell" aria-label="Клітинка 5"></button>
+            <button class="cell" type="button" data-index="5" role="gridcell" aria-label="Клітинка 6"></button>
+            <button class="cell" type="button" data-index="6" role="gridcell" aria-label="Клітинка 7"></button>
+            <button class="cell" type="button" data-index="7" role="gridcell" aria-label="Клітинка 8"></button>
+            <button class="cell" type="button" data-index="8" role="gridcell" aria-label="Клітинка 9"></button>
+        </div>
+
+        <button id="restart" class="restart" type="button">Нова гра</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
